@@ -1,6 +1,6 @@
 # Images
 
-Convert between **JPG, PNG, WEBP, TIFF, BMP, GIF and ICO**. HEIC photos from phones can be opened too.
+Convert between **JPG, PNG, WEBP, TIFF, BMP, GIF and ICO**. The Android app also opens HEIC and AVIF photos from phone cameras.
 
 - **Convert:** add pictures, pick the format under **Convert to**, click **Convert**.
 - **Resize:** by pixels, by percent, or to a target file size (useful for forms and email attachments).
