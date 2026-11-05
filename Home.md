@@ -18,7 +18,7 @@ Results are saved next to the originals, or in the folder you choose in the **Sa
 | Tool | What it does |
 |---|---|
 | [[Images]] | Convert between picture formats, resize, combine pictures into a PDF or Word file, read text from pictures |
-| [[To Excel|To-Excel]] | Pull tables out of PDFs, scans and photos into Excel or CSV |
+| [To Excel](To-Excel) | Pull tables out of PDFs, scans and photos into Excel or CSV |
 | [[Documents]] | Convert between PDF, Word, ODT, RTF, TXT, Markdown, HTML, EPUB, PowerPoint and Excel; combine files into one PDF |
 | [[Video]] | Convert and compress videos, trim, crop, make GIFs, save the sound, save frames as pictures |
 
