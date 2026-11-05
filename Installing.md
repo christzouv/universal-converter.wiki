@@ -6,7 +6,7 @@
 - **Microsoft Store:** [Universal Converter: PDF, Video & Images](https://apps.microsoft.com/detail/9MZPJBDX706J) installs without the warning, and the Store keeps it up to date.
 - **Uninstall:** Windows Settings > Apps > Installed apps > Universal Converter > Uninstall, or the "Uninstall Universal Converter" shortcut in its Start menu folder. You are asked whether to keep your settings.
 
-## Mac (beta: Apple silicon, M1 or newer, macOS 12 or later)
+## Mac (Apple silicon, M1 or newer, macOS 12 or later)
 1. Download the `.dmg` from the [website](https://christzouv.github.io/universal-converter/) or the [Mac releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Mac%22&expanded=true).
 2. Open it and drag **Universal Converter** into **Applications**.
 3. The app isn't signed by Apple, so the first time macOS blocks it. Try to open it once and click **Done** on the warning. Then open **System Settings > Privacy & Security**, scroll down, click **Open Anyway** next to the message about Universal Converter and confirm with your password. You only do this once.

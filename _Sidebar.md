@@ -1,10 +1,10 @@
 **[[Home]]**
 
 - [[Installing]]
-- [[Images]]
-- [[To Excel|To-Excel]]
 - [[Documents]]
+- [[Images]]
 - [[Video]]
+- [[To Excel|To-Excel]]
 - [[Text recognition (OCR)|Text-recognition-OCR]]
 - [[Updates]]
 - [[Settings and languages|Settings-and-languages]]

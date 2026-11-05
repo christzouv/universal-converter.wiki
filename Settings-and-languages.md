@@ -1,7 +1,7 @@
 # Settings and languages
 
 - **Language:** chosen in the Windows installer, or later in **Settings > Appearance > Language**: English, Greek, Spanish, Italian, German, French, Portuguese, Simplified Chinese, Japanese and Korean. On Android, English and Greek are built in and the others download when you choose them.
-- **Appearance:** light or dark.
+- **Appearance:** dark (the default), light, or matching your system (Settings > Appearance; on Android, Match phone).
 - **Your data:** turn automatic error reports on or off, or send a report about a problem yourself. See [[Privacy and error reports|Privacy-and-error-reports]].
 - **Keyboard (⌘ instead of Ctrl on a Mac):** Ctrl+O adds files, Ctrl+Enter starts converting, Delete removes the selected file from the list.
 
