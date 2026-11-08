@@ -5,6 +5,7 @@
 - [[Images]]
 - [[Video]]
 - [[To Excel|To-Excel]]
+- [[Sign]]
 - [[Text recognition (OCR)|Text-recognition-OCR]]
 - [[Updates]]
 - [[Settings and languages|Settings-and-languages]]
