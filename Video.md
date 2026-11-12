@@ -14,7 +14,7 @@ Universal Converter opens MKV, MOV, AVI, WMV, FLV, MPG, TS, WebM, MP4 and more.
 **Faster video:** if your computer has an NVIDIA, AMD or Intel graphics chip, click **Use graphics card** in the Video section. Conversions are usually 5-20 times faster; when the chosen options allow it, the whole conversion runs on the graphics card.
 
 ## Android
-MP4 or MKV with H.264 or H.265; trim, crop, rotate and resize; save frames; or keep the sound as M4A. The phone's own video hardware does the work.
+MP4, MKV, WebM, MOV or GIF; trim, crop, rotate and resize; save frames; or keep only the sound as M4A, OGG or WAV. MP4, MKV and MOV use H.264 or H.265 from the phone's own video hardware; WebM uses the open VP9 and Opus formats.
 
 Tips
 - To make a video smaller, pick MP4 and lower the quality until the size suits you.
