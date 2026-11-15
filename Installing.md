@@ -15,5 +15,5 @@
 ## Android (10 or newer)
 1. Download the APK on your phone from the [website](https://christzouv.github.io/universal-converter/) or the [Android releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Android%22&expanded=true).
 2. Open it and allow the install when asked.
-- All 18 languages are built in; choose one in the app's Settings.
+- All 22 languages are built in; choose one in the app's Settings.
 - **Uninstall:** like any other app, from the home screen or Android Settings > Apps.

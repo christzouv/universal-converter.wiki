@@ -2,7 +2,7 @@
 
 **Universal Converter** is a free-to-use app that converts images, documents, videos and audio, builds and signs PDFs, fills in forms and pulls tables into Excel. Everything happens on your own device: your files are never uploaded anywhere.
 
-It runs on **Windows** 10 and 11, **Mac** (Apple silicon) and **Android** 10 or newer, in English, Greek, Spanish, Italian, German, French, Portuguese, Polish, Russian, Arabic, Hebrew, Simplified Chinese, Japanese, Korean, Tamil, Afrikaans, Yoruba and Hausa.
+It runs on **Windows** 10 and 11, **Mac** (Apple silicon) and **Android** 10 or newer, in English, Greek, Spanish, Italian, German, French, Portuguese, Polish, Russian, Arabic, Hebrew, Simplified Chinese, Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish and Vietnamese.
 
 **Download:** [website](https://christzouv.github.io/universal-converter/) · [Releases](https://github.com/christzouv/universal-converter/releases) · [Microsoft Store](https://apps.microsoft.com/detail/9MZPJBDX706J)
 
@@ -10,7 +10,7 @@ It runs on **Windows** 10 and 11, **Mac** (Apple silicon) and **Android** 10 or 
 1. [[Install it|Installing]] on your device.
 2. Pick a tab: **Documents & PDF**, **Images**, **Video**, **To Excel** or **Sign**.
 3. Drag files or folders into the window, or click **Add files** (Ctrl+O, ⌘O on a Mac).
-4. Choose the format and options, then click **Convert** (Ctrl+Enter, ⌘Enter on a Mac).
+4. Click a format under **Convert to**: its options open right under it (click it again to close them). Then click **Convert** (Ctrl+Enter, ⌘Enter on a Mac).
 
 Results are saved next to the originals, or in the folder you choose in the **Save to** box at the bottom.
 
