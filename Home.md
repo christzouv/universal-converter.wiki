@@ -27,4 +27,4 @@ If you add files that another tab converts, the app tells you which tab and take
 
 More: [[Text recognition (OCR)|Text-recognition-OCR]] · [[Updates]] · [[Settings and languages|Settings-and-languages]] · [[Privacy and error reports|Privacy-and-error-reports]] · [[Troubleshooting]] · [[Supporting the project|Supporting-the-project]]
 
-Questions, problems and ideas: [open an issue](https://github.com/christzouv/universal-converter/issues), or email [universal.converter@outlook.com](mailto:universal.converter@outlook.com) - also to suggest a language.
+Questions, problems and ideas: email [universal.converter@outlook.com](mailto:universal.converter@outlook.com) - also to suggest a language - or [open an issue](https://github.com/christzouv/universal-converter/issues) if you use GitHub.

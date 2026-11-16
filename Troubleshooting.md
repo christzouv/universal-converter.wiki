@@ -12,4 +12,4 @@
 
 **A Word or PowerPoint file doesn't look exactly right as a PDF.** Install LibreOffice (free) for exact Office layouts (see [[Documents]]).
 
-**Something else went wrong.** Report it from **Settings > Your data > Send an error report**, or [open an issue](https://github.com/christzouv/universal-converter/issues). On Windows, the file `%APPDATA%\Universal Converter\app.log` helps to find out why.
+**Something else went wrong.** Send a report from **Settings > Your data > Send an error report** (it goes straight away), or email [universal.converter@outlook.com](mailto:universal.converter@outlook.com). On Windows, the file `%APPDATA%\Universal Converter\app.log` helps to find out why.
