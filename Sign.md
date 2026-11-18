@@ -1,6 +1,6 @@
 # Sign
 
-Sign PDFs and fill in forms, on your own device.
+Sign PDFs and fill in forms, on your own device. You can also sign while converting: in **Documents & PDF** and **Images**, switch on **Sign** in the PDF options, and the page window opens for every PDF the run makes.
 
 1. Open the **Sign** tab and add one or more PDFs.
 2. Next to **Signature**, click **Change** and make your signature: **Type** your name and pick a style, **Draw** it with the mouse, a pen or a finger, or use a **Picture** of it on paper (the paper is removed). Make your **Initials** the same way if you need them.

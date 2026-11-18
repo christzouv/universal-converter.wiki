@@ -4,7 +4,7 @@
 - [[Documents]]
 - [[Images]]
 - [[Video]]
-- [[To Excel|To-Excel]]
+- [[Tables to Excel|To-Excel]]
 - [[Sign]]
 - [[Text recognition (OCR)|Text-recognition-OCR]]
 - [[Updates]]
