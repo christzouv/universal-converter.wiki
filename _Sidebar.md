@@ -13,4 +13,4 @@
 - [[Troubleshooting]]
 - [[Supporting the project|Supporting-the-project]]
 
-[Website](https://christzouv.github.io/universal-converter/) · [Download](https://github.com/christzouv/universal-converter/releases/latest)
+[Website](https://getuniversalconverter.com/) · [Download](https://github.com/christzouv/universal-converter/releases/latest)

@@ -1,1 +1,1 @@
-Universal Converter © 2026 Christos Tzouvaras · [Website](https://christzouv.github.io/universal-converter/) · [Report a problem](https://github.com/christzouv/universal-converter/issues) · [universal.converter@outlook.com](mailto:universal.converter@outlook.com)
+Universal Converter © 2026 Christos Tzouvaras · [Website](https://getuniversalconverter.com/) · [Report a problem](https://github.com/christzouv/universal-converter/issues) · [universal.converter@outlook.com](mailto:universal.converter@outlook.com)
