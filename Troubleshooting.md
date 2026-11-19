@@ -10,6 +10,5 @@
 
 **Text recognition misses words.** Use a sharper, straighter photo and choose the right alphabet next to **Languages** (see [[Text recognition (OCR)|Text-recognition-OCR]]).
 
-**A Word or PowerPoint file doesn't look exactly right as a PDF.** Install LibreOffice (free) for exact Office layouts (see [[Documents]]).
 
 **Something else went wrong.** Send a report from **Settings > Your data > Send an error report** (it goes straight away), or email [universal.converter@outlook.com](mailto:universal.converter@outlook.com). On Windows, the file `%APPDATA%\Universal Converter\app.log` helps to find out why.
