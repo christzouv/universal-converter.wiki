@@ -15,5 +15,11 @@
 ## Android (10 or newer)
 1. Download the APK on your phone from the [website](https://getuniversalconverter.com/) or the [Android releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Android%22&expanded=true).
 2. Open it and allow the install when asked.
-- All 22 languages are built in; choose one in the app's Settings.
+- All 34 languages are built in; choose one in the app's Settings.
 - **Uninstall:** like any other app, from the home screen or Android Settings > Apps.
+
+## Linux (64-bit x86_64: Ubuntu 22.04, Debian 12, Fedora 36 or later)
+1. Download `Universal-Converter-x.y-x86_64.AppImage` from the [website](https://getuniversalconverter.com/) or the [Linux releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Linux%22&expanded=true).
+2. Make it executable: right-click it, open **Properties > Permissions** and allow it to run as a program (or in a terminal: `chmod +x Universal-Converter-*.AppImage`).
+3. Double-click it. Nothing is installed: the app is this one file.
+- **Uninstall:** delete the AppImage. Settings are kept in `~/.config/Universal Converter`.

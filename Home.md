@@ -2,7 +2,7 @@
 
 **Universal Converter** is a free-to-use app that converts images, documents, videos and audio, builds and signs PDFs, fills in forms and pulls tables into Excel. Everything happens on your own device: your files are never uploaded anywhere.
 
-It runs on **Windows** 10 and 11, **Mac** (Apple silicon) and **Android** 10 or newer, in English, Greek, Spanish, Italian, German, French, Portuguese, Polish, Russian, Arabic, Hebrew, Simplified Chinese, Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish and Vietnamese.
+It runs on **Windows** 10 and 11, **Mac** (Apple silicon), **Linux** (64-bit) and **Android** 10 or newer, in English, Greek, Spanish, Italian, German, French, Portuguese, Polish, Russian, Arabic, Hebrew, Simplified Chinese, Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish, Vietnamese, Swedish, Dutch, Danish, Brazilian Portuguese, Ukrainian, Czech, Romanian, Bulgarian, Norwegian, Malay, Filipino and Swahili.
 
 **Download:** [website](https://getuniversalconverter.com/) · [Releases](https://github.com/christzouv/universal-converter/releases) · [Microsoft Store](https://apps.microsoft.com/detail/9MZPJBDX706J)
 
