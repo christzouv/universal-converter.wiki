@@ -14,7 +14,7 @@ It runs on **Windows** 10 and 11, **Mac** (Apple silicon), **Linux** (64-bit) an
 
 Results are saved next to the originals, or in the folder you choose in the **Save to** box at the bottom.
 
-When a conversion finishes, the app says **Conversion completed** and names the saved file. On Android, results go to Download/Universal Converter, or to the place chosen in **Settings > Saving files** (asked once, after the first conversion).
+When a conversion finishes, the app says **Conversion completed** and names the saved file. On Android, results go to Download/Universal Converter, or to the place chosen in **Settings > Default save location** (asked once, after the first conversion).
 
 If you add files that another tab converts, the app tells you which tab and takes them there with one click. Tabs and formats you don't use can be hidden in **Settings > Tabs and formats**. On the **About** tab, each tool's **How to use** button opens its instructions.
 
