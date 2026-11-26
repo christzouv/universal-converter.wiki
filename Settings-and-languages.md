@@ -5,6 +5,8 @@
 - **Formats:** hide the formats you don't use; they come back with one click.
 - **Default formats:** what a file with no format chosen becomes (PDF files, other documents, pictures, videos, sound), and whether a message lists them first.
 - **Default save location (Android):** Downloads (Download/Universal Converter), a Conversions folder in Documents, or any folder you pick.
+- **Notifications (Android, from 4.0):** conversions keep running when you leave the app, also with the screen off; switch this on and a notification tells you when one is done (the app asks once).
+- **Shake to convert (Android, from 4.0):** shake the phone firmly while the file list is on the screen to start Convert - small movements don't count. On by default; switch it off here.
 - **Your data:** turn automatic error reports on or off, or send a report about a problem yourself. See [[Privacy and error reports|Privacy-and-error-reports]].
 - **Keyboard (⌘ instead of Ctrl on a Mac):** Ctrl+O adds files, Ctrl+Enter starts converting, Delete removes the selected file from the list.
 
