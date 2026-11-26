@@ -2,7 +2,8 @@
 
 - **Language:** chosen in the Windows installer, or later in **Settings > Appearance > Language**: English, Greek, Spanish, Italian, German, French, Portuguese, Polish, Russian, Arabic, Hebrew, Simplified Chinese, Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish, Vietnamese, Swedish, Dutch, Danish, Brazilian Portuguese, Ukrainian, Czech, Romanian, Bulgarian, Norwegian, Malay, Filipino and Swahili. On Android all 34 are built in too: **Settings > App language**.
 - **Appearance:** dark (the default), light, or matching your system (Settings > Appearance; on Android, Match phone).
-- **Tabs and formats:** hide the tabs and formats you don't use; they come back with one click. A file you open into a hidden tab still opens there.
+- **Formats:** hide the formats you don't use; they come back with one click.
+- **Default formats:** what a file with no format chosen becomes (PDF files, other documents, pictures, videos, sound), and whether a message lists them first.
 - **Default save location (Android):** Downloads (Download/Universal Converter), a Conversions folder in Documents, or any folder you pick.
 - **Your data:** turn automatic error reports on or off, or send a report about a problem yourself. See [[Privacy and error reports|Privacy-and-error-reports]].
 - **Keyboard (⌘ instead of Ctrl on a Mac):** Ctrl+O adds files, Ctrl+Enter starts converting, Delete removes the selected file from the list.

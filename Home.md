@@ -8,15 +8,15 @@ It runs on **Windows** 10 and 11, **Mac** (Apple silicon), **Linux** (64-bit) an
 
 ## Getting started
 1. [[Install it|Installing]] on your device.
-2. Pick a tab: **Documents & PDF**, **Images**, **Video** or **Sign**.
-3. Drag files or folders into the window, or click **Add files** (Ctrl+O, ⌘O on a Mac).
-4. Click a format under **Convert to**: its options open right under it (click it again to close them). Then click **Convert** (Ctrl+Enter, ⌘Enter on a Mac).
+2. Drag files or folders into the window - documents, PDFs, pictures, videos and sound together - or click **Add files** (Ctrl+O, ⌘O on a Mac). On Android, tap **Add files** or share files to the app.
+3. Click a file in the list: its own options open at the side (on Android, tap it). Click a format under **Convert to**: its options open right under it.
+4. Click **Convert** (Ctrl+Enter, ⌘Enter on a Mac) - every file in the list is converted, each with its own settings. Files with no format chosen get the default one (**Settings > Default formats**; a message lists them first).
 
 Results are saved next to the originals, or in the folder you choose in the **Save to** box at the bottom.
 
 When a conversion finishes, the app says **Conversion completed** and names the saved file. On Android, results go to Download/Universal Converter, or to the place chosen in **Settings > Default save location** (asked once, after the first conversion).
 
-If you add files that another tab converts, the app tells you which tab and takes them there with one click. Tabs and formats you don't use can be hidden in **Settings > Tabs and formats**. On the **About** tab, each tool's **How to use** button opens its instructions.
+Since 4.0 there are no tabs: one screen for every file. Every file has its own settings - **Copy settings from the previous … file** and **Copy to every … file** copy them (videos: the previous video / all videos), and **Next file** goes on to the next one. Formats you don't use can be hidden in **Settings > Formats**. **Settings**, **Updates**, **Help** and **Support** are at the top of the window; in **Help**, each tool's **How to use** button opens its instructions.
 
 ## Guides
 | Tool | What it does |
