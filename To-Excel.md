@@ -1,8 +1,8 @@
 # Tables to Excel
 
-Pull tables out of **PDFs, scans and photos** into **Excel (.xlsx) or CSV**: bank statements, invoices, price lists, timetables. Since 3.5 there is no separate To Excel tab: Excel and CSV are formats in **Documents & PDF** (PDFs and Word files) and **Images** (photos and scans).
+Pull tables out of **PDFs, scans and photos** into **Excel (.xlsx) or CSV**: bank statements, invoices, price lists, timetables. Excel and CSV are formats like the others: for PDFs and Word files, and for photos and scans.
 
-1. Open **Documents & PDF** or **Images** and add the files.
+1. Add the files.
 2. Under **Convert to**, choose **Excel (.xlsx)** or **CSV**: its options open right under it (how PDFs are read, the languages, the number format, **Everything on one sheet**).
 3. Click **Convert**.
 

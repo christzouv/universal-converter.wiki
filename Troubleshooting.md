@@ -6,7 +6,7 @@
 
 **Android won't install the APK.** Allow your browser or file manager to install apps when Android asks, and check that the phone runs Android 10 or newer.
 
-**Video is slow.** Turn on **Use graphics card** in the Video section (Windows and Mac). Very long or 4K videos still take time.
+**Video is slow.** Click **Use graphics card (much faster)** in a video's options (Windows, Mac and Linux). Very long or 4K videos still take time.
 
 **Text recognition misses words.** Use a sharper, straighter photo and choose the right alphabet next to **Languages** (see [[Text recognition (OCR)|Text-recognition-OCR]]).
 

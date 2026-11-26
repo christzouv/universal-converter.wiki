@@ -24,7 +24,7 @@ Since 4.0 there are no tabs: one screen for every file. Every file has its own s
 | [[Documents]] | Documents & PDF: convert between PDF, Word, ODT, RTF, TXT, Markdown, HTML, EPUB, PowerPoint and Excel; combine files into one PDF; compress PDFs to a chosen size |
 | [[Images]] | Convert between picture formats, resize, combine pictures into a PDF or Word file, read text from pictures; PDFs become one picture per page |
 | [[Video]] | Convert and compress videos, trim, crop, make GIFs, save the sound, save frames as pictures |
-| [Tables to Excel](To-Excel) | Excel and CSV in Documents & PDF and Images: pull tables out of PDFs, scans and photos |
+| [Tables to Excel](To-Excel) | Excel and CSV as formats for PDFs, documents, scans and photos: pull tables out of them |
 | [[Sign]] | Sign PDFs and fill in forms: typed, drawn or photographed signature, initials, date, text and ticks; signs many files at once |
 
 More: [[Text recognition (OCR)|Text-recognition-OCR]] · [[Updates]] · [[Settings and languages|Settings-and-languages]] · [[Privacy and error reports|Privacy-and-error-reports]] · [[Troubleshooting]] · [[Supporting the project|Supporting-the-project]]
