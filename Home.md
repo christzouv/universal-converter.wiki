@@ -16,7 +16,7 @@ Results are saved next to the originals, or in the folder you choose in the **Sa
 
 When a conversion finishes, the app says **Conversion completed** and names the saved file. On Android, results go to Download/Universal Converter, or to the place chosen in **Settings > Default save location** (asked once, after the first conversion).
 
-Since 4.0 there are no tabs: one screen for every file. Every file has its own settings - **Copy settings from the previous … file** and **Copy to every … file** copy them (videos: the previous video / all videos), and **Next file** goes on to the next one. Formats you don't use can be hidden in **Settings > Formats**. **Settings**, **Updates**, **Help** and **Support** are at the top of the window; in **Help**, each tool's **How to use** button opens its instructions.
+Since 4.0 there are no tabs: one screen for every file. Every file has its own settings - **Copy options from the previous … file** and **Copy options to every … file in the list** copy them (videos: the previous video / all videos), and **Next file** goes on to the next one. Formats you don't use can be hidden in **Settings > Formats**. **Settings**, **Updates**, **Help** and **Support** are at the top of the window; in **Help**, each tool's **How to use** button opens its instructions.
 
 ## Guides
 | Tool | What it does |
