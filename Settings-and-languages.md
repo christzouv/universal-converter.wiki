@@ -1,6 +1,6 @@
 # Settings and languages
 
-- **Language:** chosen in the Windows installer, or later in **Settings > Appearance > Language**: English, Greek, Spanish, Italian, German, French, Portuguese, Polish, Russian, Arabic, Hebrew, Simplified Chinese, Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish, Vietnamese, Swedish, Dutch, Danish, Brazilian Portuguese, Ukrainian, Czech, Romanian, Bulgarian, Norwegian, Malay, Filipino and Swahili. On Android all 34 are built in too: **Settings > App language**.
+- **Language:** chosen in the Windows installer, or later in **Settings > Appearance > Language**: English, Greek, Spanish, Italian, German, French, Portuguese, Polish, Russian, Arabic, Hebrew, Simplified Chinese, Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish, Vietnamese, Swedish, Dutch, Danish, Brazilian Portuguese, Ukrainian, Czech, Romanian, Bulgarian, Norwegian, Malay, Filipino, Swahili, Traditional Chinese, Hungarian, Finnish, Slovak, Slovenian, Catalan, Croatian, Lithuanian, Latvian, Estonian, Serbian, Macedonian, Marathi, Persian, Thai and Urdu. On Android all 50 are built in too: **Settings > App language**.
 - **Appearance:** dark (the default), light, or matching your system (Settings > Appearance; on Android, Match phone).
 - **Formats:** hide the formats you don't use; they come back with one click.
 - **Default formats:** what a file with no format chosen becomes (PDF files, other documents, pictures, videos, sound), and whether a message lists them first.

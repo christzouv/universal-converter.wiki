@@ -15,7 +15,7 @@
 ## Android (10 or newer)
 1. Download the APK on your phone from the [website](https://getuniversalconverter.com/) or the [Android releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Android%22&expanded=true).
 2. Open it and allow the install when asked.
-- All 34 languages are built in; choose one in the app's Settings.
+- All 50 languages are built in; choose one in the app's Settings.
 - **Uninstall:** like any other app, from the home screen or Android Settings > Apps.
 
 ## Linux (64-bit x86_64: Ubuntu 22.04, Debian 12, Fedora 36 or later)

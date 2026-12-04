@@ -2,13 +2,13 @@
 
 **Universal Converter** is a free-to-use app that converts images, documents, videos and audio, builds and signs PDFs, fills in forms and pulls tables into Excel. Everything happens on your own device: your files are never uploaded anywhere.
 
-It runs on **Windows** 10 and 11, **Mac** (Apple silicon), **Linux** (64-bit) and **Android** 10 or newer, in English, Greek, Spanish, Italian, German, French, Portuguese, Polish, Russian, Arabic, Hebrew, Simplified Chinese, Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish, Vietnamese, Swedish, Dutch, Danish, Brazilian Portuguese, Ukrainian, Czech, Romanian, Bulgarian, Norwegian, Malay, Filipino and Swahili.
+It runs on **Windows** 10 and 11, **Mac** (Apple silicon), **Linux** (64-bit) and **Android** 10 or newer, in English, Greek, Spanish, Italian, German, French, Portuguese, Polish, Russian, Arabic, Hebrew, Simplified Chinese, Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish, Vietnamese, Swedish, Dutch, Danish, Brazilian Portuguese, Ukrainian, Czech, Romanian, Bulgarian, Norwegian, Malay, Filipino, Swahili, Traditional Chinese, Hungarian, Finnish, Slovak, Slovenian, Catalan, Croatian, Lithuanian, Latvian, Estonian, Serbian, Macedonian, Marathi, Persian, Thai and Urdu.
 
 **Download:** [website](https://getuniversalconverter.com/) · [Releases](https://github.com/christzouv/universal-converter/releases) · [Microsoft Store](https://apps.microsoft.com/detail/9MZPJBDX706J)
 
 ## Getting started
 1. [[Install it|Installing]] on your device.
-2. Drag files or folders into the window - documents, PDFs, pictures, videos and sound together - or click **Add files** (Ctrl+O, ⌘O on a Mac). On Android, tap **Add files** or share files to the app.
+2. Drag files or folders into the window - documents, PDFs, pictures, videos and sound together - or click **Add files** (Ctrl+O, ⌘O on a Mac). On Android, tap **Add files** or share files to the app; to convert something on paper, tap the **camera** next to Add files and take a photo of it (from 4.3).
 3. Click a file in the list: its own options open at the side (on Android, tap it). Click a format under **Convert to**: its options open right under it.
 4. Click **Convert** (Ctrl+Enter, ⌘Enter on a Mac) - every file in the list is converted, each with its own settings. Files with no format chosen get the default one (**Settings > Default formats**; a message lists them first).
 
