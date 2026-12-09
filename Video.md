@@ -11,6 +11,7 @@ Universal Converter opens MKV, MOV, AVI, WMV, FLV, MPG, TS, WebM, MP4 and more.
 - **Presets** for phones, the web, editing and archiving.
 - **Several videos, each with its own settings:** every video in the list has its own settings. Click a video to open them; **Copy options from the previous video** and **Copy options to every video in the list** copy them, and **Next file** goes on to the next one.
 - **Save frames as pictures** (one video at a time): choose **Save frames** at the top of a video's options, pick the time range and save one picture every few seconds, every frame or just one, in a subfolder named after the video.
+- **Join into one file (from 4.4):** with two or more videos or sound files in the list, switch on **Join into one file** under **Convert to**: they are put one after another, in the list order, in one file with the settings shown. Videos of another size are fitted to the first one's; a clip without sound gets silence. Also on Android.
 
 **Faster video:** if your computer has an NVIDIA, AMD or Intel graphics chip, click **Use graphics card (much faster)** in a video's options. Conversions are usually 5-20 times faster; when the chosen options allow it, the whole conversion runs on the graphics card.
 
