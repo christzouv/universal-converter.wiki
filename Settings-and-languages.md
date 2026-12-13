@@ -4,6 +4,8 @@
 - **Appearance:** dark (the default), light, or matching your system (Settings > Appearance; on Android, Match phone).
 - **Formats:** hide the formats you don't use; they come back with one click.
 - **Default formats:** what a file with no format chosen becomes (PDF files, other documents, pictures, videos, sound), and whether a message lists them first.
+- **Saved options (from 4.6):** the **Saved options** button above a file's options saves them under a name; use them again for another file, or delete a saved set. Passwords are never saved. Also on Android.
+- **Watch a folder (Windows, Mac and Linux, from 4.6):** new files put in the folder you choose are converted by themselves while the app is open, into a **Converted** folder inside it - with the default formats or a set of saved options (**Convert with**). The originals stay as they are.
 - **Default save location (Android):** Downloads (Download/Universal Converter), a Conversions folder in Documents, or any folder you pick.
 - **Notifications (Android, from 4.0):** conversions keep running when you leave the app, also with the screen off; switch this on and a notification tells you when one is done (the app asks once).
 - **Shake to convert (Android, from 4.0):** shake the phone firmly while the file list is on the screen to start Convert - small movements don't count. On by default; switch it off here.

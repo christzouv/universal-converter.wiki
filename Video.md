@@ -6,6 +6,7 @@ Universal Converter opens MKV, MOV, AVI, WMV, FLV, MPG, TS, WebM, MP4 and more.
 - **Convert and compress** to **MP4, MKV, WebM, MOV or AVI** with AV1, H.265, H.264, VP9 and more, in 8 or 10-bit. Choose the quality from 10 to 100 % (100 % at the start): lower means smaller files, or give a target size.
 - **Edit:** resize, crop, trim, rotate, deinterlace, denoise and sharpen. **Trim & rotate** holds the part to convert (the whole video at the start) with rotate, mirror and flip.
 - **Tracks:** pick which audio and subtitle tracks to keep.
+- **Subtitle file (from 4.6):** in the **Subtitles** options, add any .srt, .ass or .vtt file to the video, whatever its name.
 - **GIFs:** make a small animated GIF from part of a video.
 - **Sound only:** save just the audio as MP3, M4A, AAC, FLAC, WAV, AIFF, OGG, AC-3, MP2, WavPack, MKA, CAF or Opus.
 - **Presets** for phones, the web, editing and archiving.
