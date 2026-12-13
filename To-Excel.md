@@ -11,3 +11,6 @@ Tips
 - For photos, keep the page flat and well lit, and fill the frame with the table.
 - Pictures give their tables, or their text if they have no tables. A picture with neither can go into Excel as a picture: the app asks (**Put the picture in Excel**).
 - If amounts look wrong, check the number format (decimal comma or point) in the Excel options.
+
+## On Android
+Tap a PDF, scan or photo in the list, tap **Excel** (or CSV) and then **Convert**. Tables come out on one sheet by default. For scans and photos the app reads the text itself; pick the languages under **Languages** or leave it on automatic (alphabets not on the phone are offered as a download). A table on paper: tap the camera next to **Add files** and take a photo of it.

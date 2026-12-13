@@ -18,3 +18,5 @@ Universal Converter does every conversion itself - no other program is needed.
 - **Tables into Word:** tables in PDFs, scans and photos come into Word (DOCX and DOC) as real tables - also tables without lines, such as bank statements, invoices and price lists. Since 3.6.
 - **Old files:** old Word documents (.doc, Word 97-2003 and Word 6/95), old PowerPoint presentations (.ppt) and OpenDocument presentations (.odp) open, and you can save as old-style Word (.doc) next to DOCX. Since 3.6.
 
+## On Android
+The same conversions, **Combine into one PDF**, **Compress PDF**, **Sign** and **More PDF options** are in the Android app. Tap **Add files** (or share files to the app), tap a file to open its options, tap a format, then go back to the list and tap **Convert**. Results go to Downloads/Universal Converter (**Settings > Default save location** changes it). To convert a page on paper, tap the camera next to Add files and take a photo of it.

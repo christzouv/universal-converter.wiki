@@ -12,3 +12,6 @@ Good to know
 - Filled-in forms and everything you add become part of the page, so the result looks the same in every PDF reader.
 - Protected PDFs: enter the password under **Reading PDFs** in that PDF's options; the signed copy keeps the same password.
 - This is a visible **electronic signature** (like signing on paper), not a certificate-based digital signature. If a PDF already has a digital signature, the app warns you first: any change makes that signature invalid.
+
+## On Android
+Make your signature once: type your name and pick a style, draw it with your finger or a pen, or use a photo of it on paper. Switch on **Sign** in a PDF's options and tap **Convert**: each PDF opens with the signature lines the app found marked - tap them, or tap wherever the signature, initials, date, text or ticks should go. Each is saved as name_signed.pdf; the original stays as it was.
