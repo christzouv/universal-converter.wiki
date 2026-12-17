@@ -13,8 +13,8 @@
 - **Uninstall:** drag Universal Converter from Applications to the Bin. Settings are kept in `~/Library/Application Support/Universal Converter`.
 
 ## Android (10 or newer)
-1. Download the APK on your phone from the [website](https://getuniversalconverter.com/) or the [Android releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Android%22&expanded=true).
-2. Open it and allow the install when asked.
+1. On your phone, open [Universal Converter on Google Play](https://play.google.com/store/apps/details?id=com.christostzouvaras.universalconverter) (or search for it in the Google Play app).
+2. Tap Install in Google Play. Google Play keeps the app up to date.
 - All 50 languages are built in; choose one in the app's Settings.
 - **Uninstall:** like any other app, from the home screen or Android Settings > Apps.
 

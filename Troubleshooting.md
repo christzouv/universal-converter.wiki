@@ -4,7 +4,7 @@
 
 **A Mac says the app can't be opened, or that Apple can't check it for malware.** Try to open it once and click **Done**, then go to **System Settings > Privacy & Security** and click **Open Anyway** (see [[Installing]]). The button only appears after you have tried to open the app.
 
-**Android won't install the APK.** Allow your browser or file manager to install apps when Android asks, and check that the phone runs Android 10 or newer.
+**Google Play doesn't offer the app.** Check that the phone runs Android 10 or newer.
 
 **Video is slow.** Click **Use graphics card (much faster)** in a video's options (Windows, Mac and Linux). Very long or 4K videos still take time.
 

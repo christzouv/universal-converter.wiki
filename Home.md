@@ -4,7 +4,7 @@
 
 It runs on **Windows** 10 and 11, **Mac** (Apple silicon), **Linux** (64-bit) and **Android** 10 or newer, in English, Greek, Spanish, Italian, German, French, Portuguese, Polish, Russian, Arabic, Hebrew, Simplified Chinese, Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish, Vietnamese, Swedish, Dutch, Danish, Brazilian Portuguese, Ukrainian, Czech, Romanian, Bulgarian, Norwegian, Malay, Filipino, Swahili, Traditional Chinese, Hungarian, Finnish, Slovak, Slovenian, Catalan, Croatian, Lithuanian, Latvian, Estonian, Serbian, Macedonian, Marathi, Persian, Thai and Urdu.
 
-**Download:** [website](https://getuniversalconverter.com/) · [Releases](https://github.com/christzouv/universal-converter/releases) · [Microsoft Store](https://apps.microsoft.com/detail/9MZPJBDX706J)
+**Download:** [website](https://getuniversalconverter.com/) · [Releases](https://github.com/christzouv/universal-converter/releases) · [Microsoft Store](https://apps.microsoft.com/detail/9MZPJBDX706J) · [Google Play](https://play.google.com/store/apps/details?id=com.christostzouvaras.universalconverter)
 
 ## Getting started
 1. [[Install it|Installing]] on your device.
