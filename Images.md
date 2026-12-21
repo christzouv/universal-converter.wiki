@@ -1,6 +1,6 @@
 # Images
 
-Convert between **JPG, PNG, WEBP, AVIF, TIFF, BMP, GIF and ICO** (the Android app opens AVIF but doesn't save it). HEIC photos from iPhones and other phones open on Windows, Mac and Android; Windows needs Microsoft's HEIF Image Extensions and HEVC Video Extensions from the Microsoft Store (the app says so when they're missing).
+Convert between **JPG, PNG, WEBP, AVIF, TIFF, BMP, GIF and ICO** (the Android app opens AVIF but doesn't save it). HEIC photos from iPhones and other phones open on Windows, Mac and Android; Windows needs Microsoft's HEIF Image Extensions and HEVC Video Extensions from the Microsoft Store (the app says so when they're missing). Layered **PSD** files open too (from 5.0): the finished picture, with its see-through parts (kept in PNG); a PSD saved without its finished picture (only layers) is not converted, and the app says how to save it again.
 
 - **Convert:** add pictures, pick the format under **Convert to**, click **Convert**.
 - **Resize:** by pixels, by percent, or to a target file size (useful for forms and email attachments).
@@ -11,7 +11,7 @@ Convert between **JPG, PNG, WEBP, AVIF, TIFF, BMP, GIF and ICO** (the Android ap
 - **Photo details (from 4.4):** converted and resized photos keep the date they were taken, the camera and their other details (HEIC photos too). Switch on **Remove location** under **Photo details** to leave out where a photo was taken, for sharing. The PDF options also have **More PDF options** (see [[Documents]]).
 - **Remove background (from 4.6):** switch on **Remove background** under **Background** in any picture format's options: the subject of the picture stays and the rest becomes see-through (PNG, WEBP and AVIF) or white (the other formats). It needs one extra file (44 MB), downloaded once after the app asks; after that it works without the internet. Also on Android (PNG and WEBP see-through).
 - **Pictures into a video (from 4.6):** choose **MP4** or **GIF** for the pictures and switch on **Combine into one video** or **Combine into one moving GIF** - like Combine into one PDF - then set **Seconds per picture**. The pictures follow the list order. Also on Android.
-- **Word and PDF:** under **In the Word file** / **In the PDF file** choose **Automatic** (the default, from 4.3: a photo or scan of a page, a receipt or a form becomes editable text and tables, other pictures stay pictures), **Picture only**, **Editable text and tables** (the picture's text and tables, read with text recognition, as text and tables you can edit) or **Picture and text below**.
+- **Word and PDF:** under **In the Word file** / **In the PDF file** choose **Editable text and tables** (the picture's text and tables, read with text recognition, as text and tables you can edit), **Picture only**, or **Text and tables, then the picture** (the default from 5.0: the text first, then the picture, under it or on the next page; a picture without text goes in as it is).
 - **Excel:** a picture gives its tables, or, if it has none, its text in one column. If it has neither, the app says so and offers **Put the picture in Excel**.
 - **PDFs:** add a PDF and choose an image format: every page becomes its own picture (name-1.png, name-2.png...).
 - **Read the text (OCR):** turn the text in photos and scans into editable text. See [[Text recognition (OCR)|Text-recognition-OCR]].
